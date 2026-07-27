@@ -1,11 +1,11 @@
 import Input from "./Input";
 
-const StepOne = () => {
+const StepOne = ({ handleInputValue }) => {
   return (
     <div>
-      <Input title="First name"></Input>
-      <Input title="last name"></Input>
-      <Input title="Username"></Input>
+      <Input title="First name" handleInputValue={handleInputValue}></Input>
+      <Input title="last name" handleInputValue={handleInputValue}></Input>
+      <Input title="Username" handleInputValue={handleInputValue}></Input>
     </div>
   );
 };

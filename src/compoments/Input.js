@@ -1,4 +1,7 @@
-const Input = ({ title, type }) => {
+const Input = ({ title, type, handleInputValue }) => {
+  const handleOnChange = (event) => {
+    handleInputValue(event.target.value, title);
+  };
   return (
     <div>
       <label className="text-[#334155] text-[14px] font-semibold">
@@ -7,7 +10,11 @@ const Input = ({ title, type }) => {
         <span className="text-red-500"> *</span>
       </label>
 
-      <input type={type} className=" p-3 rounded-lg border-2 w-full"></input>
+      <input
+        onChange={handleOnChange}
+        type={type}
+        className=" p-3 rounded-lg border-2 w-full text-black"
+      ></input>
     </div>
   );
 };

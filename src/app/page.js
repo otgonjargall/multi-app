@@ -9,9 +9,16 @@ import { email } from "zod";
 export default function Home() {
   //onoodoriin 5-13 odor//
   const [current, setCurrent] = useState(0);
+
+  const [data, setData] = useState({});
   const StepComponent = [StepOne, StepTwo, StepThree][current];
   const handleOnNext = () => setCurrent(current + 1);
   const handleOnBack = () => setCurrent(current - 1);
+
+  const handleInputValue = (inputValue, key) => {
+    setData({ ...data, [key]: inputValue });
+  };
+  console.log(data);
   //onoodoriin 5-14 odor//
 
   // onoodoriin 5-15 odor//
@@ -44,7 +51,7 @@ export default function Home() {
           </p>
         </div>
         {/* <StepOne></StepOne> */}
-        <StepComponent />
+        <StepComponent handleInputValue={handleInputValue} />
         {/* <StepThree></StepThree> */}
         <div className="flex gap-3">
           <button

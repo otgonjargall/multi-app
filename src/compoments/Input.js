@@ -1,4 +1,4 @@
-const Input = ({ title, type, handleInputValue }) => {
+const Input = ({ title, type, handleInputValue, error, message }) => {
   const handleOnChange = (event) => {
     handleInputValue(event.target.value, title);
   };
@@ -11,10 +11,12 @@ const Input = ({ title, type, handleInputValue }) => {
       </label>
 
       <input
+        style={error === true ? { border: "1px solid #E14942" } : null}
         onChange={handleOnChange}
         type={type}
         className=" p-3 rounded-lg border-2 w-full text-black"
       ></input>
+      {error && <p className="text-red-500">{message}</p>}
     </div>
   );
 };

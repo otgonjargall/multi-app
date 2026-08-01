@@ -37,9 +37,7 @@ export default function Home() {
     setData({ ...data, [key]: inputValue });
   };
   console.log(data);
-  //onoodoriin 5-14 odor//
 
-  // onoodoriin 5-15 odor//
 
   return (
     <div className="flex items-center  bg-blue-300  justify-center h-sreen">
@@ -58,9 +56,9 @@ export default function Home() {
             Please provide all current information accurately.
           </p>
         </div>
-        {/* <StepOne></StepOne> */}
+
         <StepComponent handleInputValue={handleInputValue} />
-        {/* <StepThree></StepThree> */}
+
         <div className="flex gap-3">
           <button
             onClick={handleOnBack}

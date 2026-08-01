@@ -10,3 +10,4 @@ const StepOne = ({ handleInputValue }) => {
   );
 };
 export default StepOne;
+// 8-1 4tsagiin hoorond
